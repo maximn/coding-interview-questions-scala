@@ -48,7 +48,7 @@ jobs:
 
     - name: TestGlance
       if: always() && matrix.java == '25'
-      uses: testglance/action@894658b4b934376577d75190eff46fcfa9d7fde6 # v1
+      uses: testglance/action@ae4f74d87d94b7dd60d922b629ad641f9c8eee2f # v1
       with:
         github-token: ${{ github.token }}
         report-path: '**/test-reports/TEST-*.xml'
